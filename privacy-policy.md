@@ -1,0 +1,1 @@
+This application is a personal project created for testing and learning the Pinterest API. No user data is sold, shared, or stored beyond what is necessary to interact with Pinterest services. Users may revoke access at any time through their Pinterest account settings.
